@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-typing.svg" alt="林思涵 · Sihan Lin" width="100%" />
+  <img src="./assets/hero-typing.svg" alt="Cynthia" width="100%" />
 </p>
 
 <p align="center">
@@ -14,18 +14,20 @@
   <a href="#english-version"><strong>English</strong></a>
   ·
   <a href="#中文版"><strong>中文</strong></a>
+  ·
+  <a href="#repositories"><strong>Repositories / 仓库</strong></a>
 </p>
 
 ## English Version
 
-Hi, I’m **Sihan Lin (林思涵)**, a computer science undergraduate at Guangdong University of Technology, graduating in 2027. I build AI applications for workplace automation, research, and page building. I’m interested in how agents carry out tasks reliably and how natural-language requests become pages and workflows that people can use.
+Hi, I’m **Cynthia**, a computer science undergraduate at Guangdong University of Technology, graduating in 2027. I build AI applications for workplace automation, research, and page building. I’m interested in how agents carry out tasks reliably and how natural-language requests become pages and workflows that people can use.
 
 - **Agent engineering** — I’ve worked on a DingTalk-connected agent workbench, including scheduling, delivery monitoring, and MCP and RAG configuration. My internship work also included benchmarks for agents’ code-editing capabilities.
 - **Generative UI** — As the GENUI project owner, I led the design and implementation of a tool that turns natural-language requests into pages and workflows for livestream teams.
 
 ## 中文版
 
-你好，我是 **林思涵**，广东工业大学计算机科学与技术专业本科生，2027 届。我主要做面向办公自动化、调研和页面搭建的 AI 应用开发，关注 Agent 如何稳定地执行任务，以及如何把自然语言需求转化为团队能直接使用的页面和流程。
+你好，我是 **Cynthia**，广东工业大学计算机科学与技术专业本科生，2027 届。我主要做面向办公自动化、调研和页面搭建的 AI 应用开发，关注 Agent 如何稳定地执行任务，以及如何把自然语言需求转化为团队能直接使用的页面和流程。
 
 - **Agent 工程** — 参与过对接钉钉的 Agent 工作台建设，涉及定时调度、投递监测、MCP 与 RAG 配置管理。实习期间也接触过用于评估 Agent 代码修改能力的 SWE 系列 Benchmark。
 - **生成式 UI** — 作为 GENUI 项目负责人，我负责从产品设计到落地，为直播搭建团队实现从自然语言到页面和流程的低代码搭建工具。
@@ -143,17 +145,32 @@ Undergraduate in Computer Science and Technology · Fuxi Class, a joint training
 - **GPA: 4.01 / 5.0** · Top 5% of cohort / 年级前 5%
 - Guangdong provincial second prize in the national undergraduate mathematical modeling competition as team lead, four university scholarships, and two software copyrights / 全国大学生数学建模竞赛广东省分赛二等奖（队长）、校级优秀学生奖学金 4 项、计算机软件著作权 2 项
 
-<!--
-填入本人公开仓库的真实链接后，可启用开源项目区。
+<a id="repositories" name="repositories"></a>
+## Public Repositories / 公开仓库
 
-### Open Source Projects / 开源项目
+### My Projects / 自建项目
 
-| Project / 项目 | Description / 简介 |
+| 📦 Repository / 仓库 | About / 简介 | ⭐ Stars | 🍴 Forks | 🛎 Issues | 📬 PRs |
+| :--- | :--- | ---: | ---: | ---: | ---: |
+| [ShopSense](https://github.com/littlestar030/ShopSense) | 对话式多模态商品推荐 / Conversational multimodal product recommendations | [![stars](https://img.shields.io/github/stars/littlestar030/ShopSense?style=flat-square&label=stars&color=blue)](https://github.com/littlestar030/ShopSense/stargazers) | [![forks](https://img.shields.io/github/forks/littlestar030/ShopSense?style=flat-square&label=forks&color=blue)](https://github.com/littlestar030/ShopSense/forks) | [![issues](https://img.shields.io/github/issues/littlestar030/ShopSense?style=flat-square&label=issues&color=yellow)](https://github.com/littlestar030/ShopSense/issues) | [![pull requests](https://img.shields.io/github/issues-pr/littlestar030/ShopSense?style=flat-square&label=pull%20requests&color=yellow)](https://github.com/littlestar030/ShopSense/pulls) |
+| [PharmaLink](https://github.com/littlestar030/PharmaLink) | 药物相互作用预测 Web 应用 / Drug interaction prediction web app | [![stars](https://img.shields.io/github/stars/littlestar030/PharmaLink?style=flat-square&label=stars&color=blue)](https://github.com/littlestar030/PharmaLink/stargazers) | [![forks](https://img.shields.io/github/forks/littlestar030/PharmaLink?style=flat-square&label=forks&color=blue)](https://github.com/littlestar030/PharmaLink/forks) | [![issues](https://img.shields.io/github/issues/littlestar030/PharmaLink?style=flat-square&label=issues&color=yellow)](https://github.com/littlestar030/PharmaLink/issues) | [![pull requests](https://img.shields.io/github/issues-pr/littlestar030/PharmaLink?style=flat-square&label=pull%20requests&color=yellow)](https://github.com/littlestar030/PharmaLink/pulls) |
+| [customer-tracking-system](https://github.com/littlestar030/customer-tracking-system) | 客户跟踪管理 / Customer tracking with Vue 3, Flask, and openGauss | [![stars](https://img.shields.io/github/stars/littlestar030/customer-tracking-system?style=flat-square&label=stars&color=blue)](https://github.com/littlestar030/customer-tracking-system/stargazers) | [![forks](https://img.shields.io/github/forks/littlestar030/customer-tracking-system?style=flat-square&label=forks&color=blue)](https://github.com/littlestar030/customer-tracking-system/forks) | [![issues](https://img.shields.io/github/issues/littlestar030/customer-tracking-system?style=flat-square&label=issues&color=yellow)](https://github.com/littlestar030/customer-tracking-system/issues) | [![pull requests](https://img.shields.io/github/issues-pr/littlestar030/customer-tracking-system?style=flat-square&label=pull%20requests&color=yellow)](https://github.com/littlestar030/customer-tracking-system/pulls) |
+| [gomoku-game](https://github.com/littlestar030/gomoku-game) | JavaScript 五子棋 / JavaScript Gomoku game | [![stars](https://img.shields.io/github/stars/littlestar030/gomoku-game?style=flat-square&label=stars&color=blue)](https://github.com/littlestar030/gomoku-game/stargazers) | [![forks](https://img.shields.io/github/forks/littlestar030/gomoku-game?style=flat-square&label=forks&color=blue)](https://github.com/littlestar030/gomoku-game/forks) | [![issues](https://img.shields.io/github/issues/littlestar030/gomoku-game?style=flat-square&label=issues&color=yellow)](https://github.com/littlestar030/gomoku-game/issues) | [![pull requests](https://img.shields.io/github/issues-pr/littlestar030/gomoku-game?style=flat-square&label=pull%20requests&color=yellow)](https://github.com/littlestar030/gomoku-game/pulls) |
+
+### Forks / 派生仓库
+
+| Repository / 仓库 | About / 简介 |
 | :--- | :--- |
-| [Project name](https://github.com/GITHUB_USERNAME/REPO_NAME) | Brief description / 一句话介绍 |
+| [hermes-agent](https://github.com/littlestar030/hermes-agent) | 个人 Agent 框架 / Personal agent framework |
+| [OpenHarness](https://github.com/littlestar030/OpenHarness) | Agent 运行框架 / Agent harness |
+| [OpenViking](https://github.com/littlestar030/OpenViking) | Agent 上下文数据库 / Agent context database |
+| [pydantic-ai](https://github.com/littlestar030/pydantic-ai) | 类型安全的 Python Agent 框架 / Type-safe Python agent framework |
+| [litellm](https://github.com/littlestar030/litellm) | 多模型 API 网关 / Multi-model API gateway |
+| [copilot-test](https://github.com/littlestar030/copilot-test) | Copilot Agent 功能测试 / Copilot Agent feature tests |
 
-RAGNotebook 项目介绍待补充。
--->
+[View all repositories / 查看全部仓库](https://github.com/littlestar030?tab=repositories)
+
+<!-- RAGNotebook 项目介绍待补充。 -->
 
 ### Visual Corner / 『君の名は。』
 
