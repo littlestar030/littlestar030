@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2800&amp;pause=900&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=900&amp;height=50&amp;lines=AI+Application+Developer+%7C+Class+of+2027%3BAgent+Runtimes+%2F+MCP+%2F+RAG%3BGenerative+UI+%2F+Python+%2F+TypeScript" alt="AI Application Developer · Class of 2027 · Agent runtimes, MCP, RAG, and generative UI" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2800&amp;pause=900&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=900&amp;height=50&amp;lines=AI+Application+Developer+%7C+Class+of+2027%3BAgent+Runtimes+%2F+MCP+%2F+RAG%3BGenerative+UI+%2F+Python+%2F+TypeScript" alt="AI Application Developer  · Agent runtimes, MCP, RAG, and generative UI" />
 </p>
 
 <p align="center">
@@ -20,14 +20,14 @@
 
 ## English Version
 
-Hi, I’m **Cynthia**, a computer science undergraduate at Guangdong University of Technology, graduating in 2027. I build AI applications for workplace automation, research, and page building. I’m interested in how agents carry out tasks reliably and how natural-language requests become pages and workflows that people can use.
+Hi, I’m **Cynthia**, graduating in 2027. I build AI applications for workplace automation, research, and page building. I’m interested in how agents carry out tasks reliably and how natural-language requests become pages and workflows that people can use.
 
 - **Agent engineering** — I’ve worked on a DingTalk-connected agent workbench, including scheduling, delivery monitoring, and MCP and RAG configuration. My internship work also included benchmarks for agents’ code-editing capabilities.
 - **Generative UI** — As the GENUI project owner, I led the design and implementation of a tool that turns natural-language requests into pages and workflows for livestream teams.
 
 ## 中文版
 
-你好，我是 **Cynthia**，广东工业大学计算机科学与技术专业本科生，2027 届。我主要做面向办公自动化、调研和页面搭建的 AI 应用开发，关注 Agent 如何稳定地执行任务，以及如何把自然语言需求转化为团队能直接使用的页面和流程。
+你好，我是 **Cynthia**，2027 届。我主要做面向办公自动化、调研和页面搭建的 AI 应用开发，关注 Agent 如何稳定地执行任务，以及如何把自然语言需求转化为团队能直接使用的页面和流程。
 
 - **Agent 工程** — 参与过对接钉钉的 Agent 工作台建设，涉及定时调度、投递监测、MCP 与 RAG 配置管理。实习期间也接触过用于评估 Agent 代码修改能力的 SWE 系列 Benchmark。
 - **生成式 UI** — 作为 GENUI 项目负责人，我负责从产品设计到落地，为直播搭建团队实现从自然语言到页面和流程的低代码搭建工具。
@@ -122,13 +122,13 @@ Hi, I’m **Cynthia**, a computer science undergraduate at Guangdong University 
 
 ## Internship Highlights / 实习经历
 
-- **赢他科技** · 2026.04–2026.08  
+- **赢他科技**
   Worked on WinSight and benchmarks for agent code editing. Also contributed to a DingTalk RAG assistant and automated data collection for overseas product research.  
   参与 WinSight 开发与上线支持，接触 SWE 系列代码修改能力评测，并参与钉钉知识库问答与海外竞品采集。另在业务 Agent 评测中，通过提示词、策略和权限校验优化，将核心场景通过率从 **65% 提升至 88%**。
-- **喜云（广东）云计算服务有限公司** · 2025.05–2026.08  
+- **喜云（广东）云计算服务有限公司** 
   Led GENUI from product design through implementation for livestream page building.  
   担任 GENUI 项目负责人，负责直播搭建场景的低代码 AI 建站产品设计与落地。
-- **河北极路网络科技有限公司** · 2025.10–2026.03  
+- **河北极路网络科技有限公司** 
   Designed script-to-video workflows for an AI content platform, using character profiles and reference images to keep generated scenes consistent. Improved the frontend flows for renting compute and deploying ComfyUI images.  
   设计 AI 漫剧平台从剧本、角色与场景到分镜和视频的生产流程，通过角色档案与参考图约束跨镜头形象，并参与算力租用和 ComfyUI 镜像部署流程的前端交互优化。
 
@@ -138,7 +138,6 @@ Hi, I’m **Cynthia**, a computer science undergraduate at Guangdong University 
 
 ## Education / 教育背景
 
-**Guangdong University of Technology / 广东工业大学**  
 Undergraduate in Computer Science and Technology · Fuxi Class, a joint training program with Huawei · Class of 2027  
 计算机科学与技术（伏羲班）本科 · 华为智能基座联合培养 · 2027 届
 
