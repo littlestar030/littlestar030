@@ -1,5 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="90" viewBox="0 0 495 90" role="img" aria-label="GitHub language statistics pending first workflow run">
-  <rect x="0.5" y="0.5" width="494" height="89" rx="6" fill="#0D1117" stroke="#30363D"/>
-  <text x="247.5" y="40" fill="#C9D1D9" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15">GitHub language statistics</text>
-  <text x="247.5" y="64" fill="#8B949E" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12">Generated after the first workflow run</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="260" viewBox="0 0 495 260" role="img" aria-label="Most used programming languages">
+  <title>GitHub language statistics</title>
+  <rect x="0.5" y="0.5" width="494" height="259" rx="6" fill="#0D1117" stroke="#30363D"/>
+  <clipPath id="language-bar"><rect x="25" y="24" width="445" height="10" rx="5"/></clipPath>
+  <g clip-path="url(#language-bar)"><rect x="25.00" y="24" width="225.86" height="10" fill="#3572A5"/><rect x="250.86" y="24" width="181.40" height="10" fill="#41B883"/><rect x="432.26" y="24" width="20.48" height="10" fill="#F1E05A"/><rect x="452.74" y="24" width="11.29" height="10" fill="hsl(141 55% 52%)"/><rect x="464.03" y="24" width="1.63" height="10" fill="#563D7C"/><rect x="465.66" y="24" width="1.24" height="10" fill="#89E051"/><rect x="466.90" y="24" width="0.89" height="10" fill="#E34C26"/><rect x="467.79" y="24" width="0.86" height="10" fill="#3178C6"/><rect x="468.65" y="24" width="0.74" height="10" fill="#427819"/><rect x="469.40" y="24" width="0.60" height="10" fill="#384D54"/></g>
+  <g>
+      <circle cx="29" cy="59" r="4" fill="#3572A5"/>
+      <text x="39" y="63" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">Python</text>
+      <text x="223" y="63" fill="#8B949E" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">50.75%</text>
+    </g><g>
+      <circle cx="29" cy="83" r="4" fill="#41B883"/>
+      <text x="39" y="87" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">Vue</text>
+      <text x="223" y="87" fill="#8B949E" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">40.76%</text>
+    </g><g>
+      <circle cx="29" cy="107" r="4" fill="#F1E05A"/>
+      <text x="39" y="111" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">JavaScript</text>
+      <text x="223" y="111" fill="#8B949E" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">4.60%</text>
+    </g><g>
+      <circle cx="29" cy="131" r="4" fill="hsl(141 55% 52%)"/>
+      <text x="39" y="135" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">PLpgSQL</text>
+      <text x="223" y="135" fill="#8B949E" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">2.54%</text>
+    </g><g>
+      <circle cx="29" cy="155" r="4" fill="#563D7C"/>
+      <text x="39" y="159" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">CSS</text>
+      <text x="223" y="159" fill="#8B949E" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">0.37%</text>
+    </g><g>
+      <circle cx="251" cy="59" r="4" fill="#89E051"/>
+      <text x="261" y="63" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">Shell</text>
+      <text x="445" y="63" fill="#8B949E" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">0.28%</text>
+    </g><g>
+      <circle cx="251" cy="83" r="4" fill="#E34C26"/>
+      <text x="261" y="87" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">HTML</text>
+      <text x="445" y="87" fill="#8B949E" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">0.20%</text>
+    </g><g>
+      <circle cx="251" cy="107" r="4" fill="#3178C6"/>
+      <text x="261" y="111" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">TypeScript</text>
+      <text x="445" y="111" fill="#8B949E" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">0.19%</text>
+    </g><g>
+      <circle cx="251" cy="131" r="4" fill="#427819"/>
+      <text x="261" y="135" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">Makefile</text>
+      <text x="445" y="135" fill="#8B949E" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">0.17%</text>
+    </g><g>
+      <circle cx="251" cy="155" r="4" fill="#384D54"/>
+      <text x="261" y="159" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">Dockerfile</text>
+      <text x="445" y="159" fill="#8B949E" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12">0.14%</text>
+    </g>
+  <line x1="25" y1="183" x2="470" y2="183" stroke="#21262D"/>
+  <text x="25" y="207" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="10" font-weight="600" letter-spacing="1.2">FEATURED STACK</text>
+  <g>
+      <rect x="25.00" y="218" width="66" height="26" rx="6" fill="#161B22" stroke="#79C0FF" stroke-opacity="0.7"/>
+      <text x="58.00" y="235" fill="#79C0FF" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11" font-weight="600">Python</text>
+    </g><g>
+      <rect x="99.00" y="218" width="73" height="26" rx="6" fill="#161B22" stroke="#56D364" stroke-opacity="0.7"/>
+      <text x="135.50" y="235" fill="#56D364" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11" font-weight="600">FastAPI</text>
+    </g><g>
+      <rect x="180.00" y="218" width="87" height="26" rx="6" fill="#161B22" stroke="#A5D6A7" stroke-opacity="0.7"/>
+      <text x="223.50" y="235" fill="#A5D6A7" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11" font-weight="600">LangGraph</text>
+    </g><g>
+      <rect x="275.00" y="218" width="59" height="26" rx="6" fill="#161B22" stroke="#61DAFB" stroke-opacity="0.7"/>
+      <text x="304.50" y="235" fill="#61DAFB" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11" font-weight="600">React</text>
+    </g><g>
+      <rect x="342.00" y="218" width="56" height="26" rx="6" fill="#161B22" stroke="#D2A8FF" stroke-opacity="0.7"/>
+      <text x="370.00" y="235" fill="#D2A8FF" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11" font-weight="600">MCP</text>
+    </g>
 </svg>
